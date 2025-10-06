@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "Simple Website Blocker",
+  "version": "1.0",
+  "description": "Blocks access to a predefined list of websites.",
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "<all_urls>",
+    "storage"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "web_accessible_resources": [
+    "blocked.html",
+    "config.json"
+  ]
+}
